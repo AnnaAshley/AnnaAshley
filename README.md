@@ -48,7 +48,7 @@ A full-stack web application implementing the Swiss board game Brandi Dog with c
 - Core domain model designed (Game, Player, Board, Card, Move, RuleSet)
 - REST API structure established
 - Database schema and JPA mappings configured
-- Game logic and rule engine under actuve development
+- Game logic and rule engine under active development
 
 Tech: Java, Spring Boot, PostgreSQL, React
 
