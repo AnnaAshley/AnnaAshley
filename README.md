@@ -37,4 +37,46 @@ Java backend system managing IHerb autonomous warehouse robots.
 
 Tech: Java, Spring Boot, Rest, TCP, JSON 
 
-... More to be added
+---
+
+### Brandi Dog Full-Stack Multiplayer Board Game (In Progress)
+
+A full-stack web application implementing the Swiss board game Brandi Dog with custom game rules and multiplayer support.
+
+**Current Progress:**
+- Spring Boot backend architecture implemented
+- Core domain model designed (Game, Player, Board, Card, Move, RuleSet)
+- REST API structure established
+- Database schema and JPA mappings configured
+- Game logic and rule engine under actuve development
+
+Tech: Java, Spring Boot, PostgreSQL, React
+
+---
+
+### Android Water Sort Puzzle with Solver
+Android puzzle game with automatic solving algorithm.
+
+- Implemented object-oriented game engine in Java  
+- Built automatic solver using state modeling and move simulation  
+- Developed Android UI using XML layouts  
+
+Tech: Java, Android SDK, XML
+
+Repository:  
+https://github.com/AnnaAshley/Android-Water-Sort-Puzzle-Project
+
+---
+
+## What I'm Currently Focused On
+
+- Backend engineering roles (Java / Spring Boot)
+- Distributed systems and API design
+- Building scalable backend services
+
+---
+
+## Contact
+
+LinkedIn: www.linkedin.com/in/anna-ashley
+Email: agashley53@gmail.com
