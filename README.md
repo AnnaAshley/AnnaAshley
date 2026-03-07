@@ -1,8 +1,14 @@
 # Anna Ashley
 
+Java Backend Developer | Distributed Systems | Spring Boot
+
 Computer Science graduate and Java backend developer with experience building distributed systems, REST APIs, and real-time orchestration software for robotics and full-stack applications.
 
 My work focuses on backend architecture, system integration, and designing reliable software that manages complex state and communication between services.
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
 
 ---
 
@@ -31,11 +37,11 @@ Git • Maven • JUnit • Mockito • Linux CLI • Bash (basic)
 Java backend system managing IHerb autonomous warehouse robots.
 
 - Implemented TCP communication between Java server and C++ robot controllers
-- Build REST APIs for fleet control and monitoring
+- Built REST APIs for fleet control and monitoring
 - Designed grid-based reservation system to prevent robot collisions
 - Supported real-time telemetry and command dispatch
 
-Tech: Java, Spring Boot, Rest, TCP, JSON 
+Tech: Java, Spring Boot, REST, TCP, JSON 
 
 ---
 
@@ -50,7 +56,10 @@ A full-stack web application implementing the Swiss board game Brandi Dog with c
 - Database schema and JPA mappings configured
 - Game logic and rule engine under active development
 
-Tech: Java, Spring Boot, PostgreSQL, React
+Tech: Java, Spring Boot, REST, PostgreSQL, React
+
+Repository:
+https://github.com/AnnaAshley/brandi-dog
 
 ---
 
@@ -70,13 +79,14 @@ https://github.com/AnnaAshley/Android-Water-Sort-Puzzle-Project
 
 ## What I'm Currently Focused On
 
-- Backend engineering roles (Java / Spring Boot)
-- Distributed systems and API design
-- Building scalable backend services
+- Java / Spring Boot backend engineering roles
+- Distributed systems and API architecture
+- Designing scalable backend services
+- Expanding testing and system reliability practices
 
 ---
 
 ## Contact
 
-LinkedIn: www.linkedin.com/in/anna-ashley
+LinkedIn: https://www.linkedin.com/in/anna-ashley
 Email: agashley53@gmail.com
