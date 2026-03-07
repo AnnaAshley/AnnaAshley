@@ -1,4 +1,6 @@
-# Anna Ashley
+# Anna Ashley    ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
 
 Java Backend Developer | Distributed Systems | Spring Boot
 
@@ -6,9 +8,7 @@ Computer Science graduate and Java backend developer with experience building di
 
 My work focuses on backend architecture, system integration, and designing reliable software that manages complex state and communication between services.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
+
 
 ---
 
